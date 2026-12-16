@@ -4,9 +4,9 @@ This project analyzes the USA data job market, with a particular focus on Data A
 
 # Data Source
 
-The data file is stored in this project as:
+The dataset used in this project is available here:
 
-[Data](Data/data_jobs.csv)
+[Download Job Analysis Dataset](https://drive.google.com/file/d/1d3dHDQLl0llxu-AocWl9H3OfEobk2dCO/view?usp=sharing)
 
 This dataset provides a foundation for my analysis, containing detailed information on job titles, salaries, locations, and essential skills.
 
