@@ -4,7 +4,7 @@ An interactive Tableau dashboard exploring startup acquisitions, acquisition val
 
 ## Dashboard preview
 
-![Startup Acquisition Analysis dashboard](image_tableau/startup_funding_analysis.png)
+![Startup Acquisition Analysis dashboard](image_tableau/startup_acquistion_analysis.png)
 
 ## Project overview
 
