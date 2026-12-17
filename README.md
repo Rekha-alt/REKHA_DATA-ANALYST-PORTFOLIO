@@ -21,11 +21,25 @@ This portfolio showcases my hands-on projects in exploratory data analysis, desc
 
 ## Table of Contents
 
-- [Python Projects](#python-projects)
-- [SQL Projects](#sql-projects)
-- [Power BI Project](#power-bi-project)
-- [Tableau Project](#tableau-project)
-- [Excel Project](#excel-project)
+- [About](#about)
+- [Portfolio Projects](#portfolio-projects)
+  - Python
+    - [USA Job Market Analysis](Python_Data_Analytics_Projects/Job_Analysis_Project/README.md)
+    - [Market Campaign Analysis](Python_Data_Analytics_Projects/Marketing%20Campaign%20Analysis/README.md)
+    - [AeroFit – Descriptive Statistics & Probability](Python_Data_Analytics_Projects/Aerofit%20-%20Descriptive%20Statistics%20%26%20Probability/README.md)
+    - [Delhivery – Logistics Data Analysis & Feature Engineering](Python_Data_Analytics_Projects/Delhivery%20-%20Feature%20Engineering/README.md)
+    - [Walmart – Black Friday Purchase Behavior Analysis](Python_Data_Analytics_Projects/Walmart_Project/README.md)
+    - [Yulu – Hypothesis Testing & Demand Analysis](Python_Data_Analytics_Projects/Yulu%20-%20Hypothesis%20Testing/README.md)
+  - SQL
+    - [CRM Sales Opportunities Analysis](SQL%20Projects/CRM%20Sales%20Opportunities_SQL_Project/README.md)
+    - [Google Merchandise Analysis](SQL%20Projects/Google_Merchandise_SQL_Project/README.md)
+    - [Target SQL Analysis](SQL%20Projects/Target_SQL_Project/README.md)
+  - Power BI
+    - [Customer Churn Telecom Analysis](Power%20BI%20project/README.md)
+  - Tableau
+    - [Startup Venture Funding Analysis](Tableau_Project/README.md)
+  - Excel
+    - [Sales Dashboard](Excel%20project/README.md)
 - [Certifications](#certifications)
 
 
@@ -64,7 +78,7 @@ For this project, I analyzed Walmart's Black Friday transaction data to understa
 
 The skills showcased in this project are Python, Pandas, NumPy, Matplotlib, Seaborn, exploratory data analysis, descriptive statistics, Central Limit Theorem, sampling distributions, confidence interval estimation, and statistical interpretation.
 
-### CRM Sales Oppotunities
+### CRM Sales Opportunities Analysis
 
 This project analyzes CRM sales opportunities data using SQL in Google BigQuery to evaluate sales pipeline performance, revenue trends, product performance, and sales effectiveness. I used SQL queries, CTEs, window functions, aggregations, and ranking functions to explore sales opportunities across agents, products, accounts, and sectors. The analysis measured key business metrics such as win rates, revenue contribution, quarterly sales growth, deal-stage distribution, and average closing time. I also compared individual sales agent performance against team averages and identified top-performing products and accounts. The project provided insights into sales trends, customer sectors, and revenue drivers, helping identify opportunities to improve sales performance. Through this project, I strengthened my skills in SQL, data analysis, business intelligence, and data-driven decision making using Google BigQuery.
 
@@ -73,7 +87,6 @@ This project analyzes CRM sales opportunities data using SQL in Google BigQuery 
 This project analyzes Google Merchandise Store ecommerce data using SQL in Google BigQuery to understand user behavior, ecommerce activity, product performance, and conversion trends. I used SQL queries, CTEs, aggregations, joins, and nested data processing to examine user engagement, purchase behavior, traffic activity, and revenue metrics. The analysis explored key ecommerce events such as page views, sessions, purchases, and add-to-cart actions to identify customer interactions with the website. I also evaluated purchaser versus non-purchaser behavior, top-performing products, average transaction patterns, and purchase session spending. The project provided insights into customer engagement, conversion performance, and product popularity using Google Analytics 4 (GA4) ecommerce data. Through this project, I strengthened my skills in SQL, Google BigQuery, ecommerce analytics, data analysis, and business intelligence reporting.
 
 ### Target Ecommerce Data Analysis
-
 This project analyzes Target’s e-commerce operations in Brazil using SQL in Google BigQuery to uncover insights related to customer behavior, sales performance, delivery efficiency, and payment trends. I used SQL queries, CTEs, aggregations, joins, window functions, and date functions to analyze nearly 100,000 orders across customers, products, payments, sellers, and logistics data. The analysis examined order growth, seasonal purchasing patterns, customer distribution by state, freight costs, delivery performance, and payment behavior. I also evaluated revenue trends, state-level sales performance, delivery timelines, and installment usage to identify operational and business insights. The project provided a comprehensive understanding of e-commerce performance and customer purchasing patterns across Brazil. Through this project, I strengthened my skills in SQL, Google BigQuery, exploratory data analysis, business analytics, and data-driven decision making.
 
 ### Telecom Customer Churn Analysis
