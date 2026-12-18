@@ -43,7 +43,7 @@ This portfolio showcases my hands-on projects in exploratory data analysis, desc
 - [Certifications](#certifications)
 
 
-## Projects
+## Portfolio Projects
 
 ### USA Job Market Analysis ([README](Python/USA%20Job%20Market%20Analysis/README.md))
 
@@ -101,7 +101,7 @@ This project focuses on Startup Acquisition Analysis using Tableau to explore ac
 
 This project involves building an interactive Sales Dashboard in Microsoft Excel to analyze sales performance across regions, products, customer segments, and sales channels. Using Excel Pivot Tables, Pivot Charts, Slicers, and Dashboard Design techniques, I transformed raw sales data into a dynamic reporting solution. The dashboard tracks key business metrics such as Total Revenue, Total Orders, Quantity Sold, and Average Order Value, providing a comprehensive overview of sales performance. It enables users to filter data by region, year, quarter, month, product category, sales channel, and customer type for deeper analysis. The analysis highlights revenue trends, regional performance, product category contributions, sales channel effectiveness, and top-performing products. Through this project, I strengthened my skills in Excel dashboard development, data visualization, data analysis, KPI reporting, and business intelligence, creating an interactive tool for data-driven decision-making.
 
-## Certificates
+## Certifications
 
   [Scaler DSML - SQL](https://certificate.scaler.com/validate/e8e53fc39e64415ffb56ee01d12c17de742ba1399e12cb71c97c8f34c267ea60) (2026) (SCALER)
 
