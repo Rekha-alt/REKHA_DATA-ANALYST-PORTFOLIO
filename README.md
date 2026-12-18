@@ -24,22 +24,22 @@ This portfolio showcases my hands-on projects in exploratory data analysis, desc
 - [About](#about)
 - [Portfolio Projects](#portfolio-projects)
   - Python
-    - [USA Job Market Analysis](Python_Data_Analytics_Projects/Job_Analysis_Project/README.md)
-    - [Market Campaign Analysis](Python_Data_Analytics_Projects/Marketing%20Campaign%20Analysis/README.md)
-    - [AeroFit – Descriptive Statistics & Probability](Python_Data_Analytics_Projects/Aerofit%20-%20Descriptive%20Statistics%20%26%20Probability/README.md)
-    - [Delhivery – Logistics Data Analysis & Feature Engineering](Python_Data_Analytics_Projects/Delhivery%20-%20Feature%20Engineering/README.md)
-    - [Walmart – Black Friday Purchase Behavior Analysis](Python_Data_Analytics_Projects/Walmart_Project/README.md)
-    - [Yulu – Hypothesis Testing & Demand Analysis](Python_Data_Analytics_Projects/Yulu%20-%20Hypothesis%20Testing/README.md)
+    - [USA Job Market Analysis](Python/USA%20Job%20Market%20Analysis/README.md)
+    - [Marketing Campaign Analysis](Python/Marketing%20Campaign%20Analysis/README.md)
+    - [AeroFit – Descriptive Statistics & Probability](Python/Aerofit%20-%20Descriptive%20Statistics%20%26%20Probability/README.md)
+    - [Delhivery – Logistics Data Analysis & Feature Engineering](Python/Delhivery%20%E2%80%93%20Logistics%20Data%20Analysis%20%26%20Feature%20Engineering/README.md)
+    - [Walmart – Black Friday Purchase Behavior Analysis](Python/Walmart%20%E2%80%93%20Black%20Friday%20Purchase%20Behavior%20Analysis/README.md)
+    - [Yulu – Hypothesis Testing & Demand Analysis](Python/Yulu%20%E2%80%93%20Hypothesis%20Testing%20%26%20Demand%20Analysis/README.md)
   - SQL
-    - [CRM Sales Opportunities Analysis](SQL%20Projects/CRM%20Sales%20Opportunities_SQL_Project/README.md)
-    - [Google Merchandise Analysis](SQL%20Projects/Google_Merchandise_SQL_Project/README.md)
-    - [Target SQL Analysis](SQL%20Projects/Target_SQL_Project/README.md)
+    - [CRM Sales Opportunities Analysis](SQL/CRM%20Sales%20Opportunities%20Analysis/README.md)
+    - [Google Merchandise Analysis](SQL/Google%20Merchandise%20Store%20Ecommerce%20Data%20Analysis/README.md)
+    - [Target SQL Analysis](SQL/Target%20Ecommerce%20Data%20Analysis/README.md)
   - Power BI
-    - [Customer Churn Telecom Analysis](Power%20BI%20project/README.md)
+    - [Customer Churn Telecom Analysis](Power%20BI/README.md)
   - Tableau
-    - [Startup Venture Funding Analysis](Tableau_Project/README.md)
+    - [Startup Venture Funding Analysis](Tableau/README.md)
   - Excel
-    - [Sales Dashboard](Excel%20project/README.md)
+    - [Sales Dashboard](Excel/README.md)
 - [Certifications](#certifications)
 
 
@@ -49,7 +49,7 @@ This portfolio showcases my hands-on projects in exploratory data analysis, desc
 
 This project analyzes the US data job market with a focus on Data Analyst roles using Python. I performed data cleaning, preprocessing, exploratory data analysis (EDA), and data visualization on job posting data sourced from the Luke Barousse Data Jobs Dataset. Using Pandas, I explored skill demand, salary trends, and hiring patterns across major data-related roles. With Matplotlib and Seaborn, I created visualizations to identify the most in-demand skills, track skill trends over time, and compare salary distributions. The analysis also examined the relationship between skill demand and compensation to identify the most valuable skills for Data Analysts. The project was developed in Jupyter Notebook and managed using Git, GitHub, and Visual Studio Code for version control and project organization.
 
-### Market Campaign Analysis
+### Marketing Campaign Analysis
 
 This project analyzes marketing campaign and customer behavior data from 2,240 customers of Maven Marketing using Python. I performed data cleaning, preprocessing, exploratory data analysis (EDA), and statistical analysis to examine customer demographics, purchasing behavior, product spending, and campaign performance. Using Pandas and NumPy, I cleaned and transformed the data, handled missing values, and investigated outliers. I applied correlation analysis to identify factors influencing web purchases and evaluated the effectiveness of different marketing campaigns. With Matplotlib and Seaborn, I created visualizations to compare customer spending across product categories and purchasing channels. The project was developed in Jupyter Notebook and Visual Studio Code, strengthening my skills in data analysis, visualization, and business-focused problem solving.
 
